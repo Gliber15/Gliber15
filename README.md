@@ -18,35 +18,77 @@
 ---
 
 ### 🛠️ Tecnologías y herramientas
-<div>
-  <img src="https://img.shields.io/badge/-Flutter-02569B?logo=flutter&logoColor=white&style=flat-square" alt="Flutter"/>
-  <img src="https://img.shields.io/badge/-Dart-0175C2?logo=dart&logoColor=white&style=flat-square" alt="Dart"/>
-  <img src="https://img.shields.io/badge/-Firebase-FFCA28?logo=firebase&logoColor=black&style=flat-square" alt="Firebase"/>
-  <img src="https://img.shields.io/badge/-Android-3DDC84?logo=android&logoColor=black&style=flat-square" alt="Android"/>
-  <img src="https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white&style=flat-square" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white&style=flat-square" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=flat-square" alt="Git"/>
-</div>
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://flutter.dev/" target="_blank">
+        <img src="https://img.shields.io/badge/-Flutter-02569B?logo=flutter&logoColor=white&style=flat-square" alt="Flutter"/>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://dart.dev/" target="_blank">
+        <img src="https://img.shields.io/badge/-Dart-0175C2?logo=dart&logoColor=white&style=flat-square" alt="Dart"/>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://firebase.google.com/" target="_blank">
+        <img src="https://img.shields.io/badge/-Firebase-FFCA28?logo=firebase&logoColor=black&style=flat-square" alt="Firebase"/>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://www.android.com/" target="_blank">
+        <img src="https://img.shields.io/badge/-Android-3DDC84?logo=android&logoColor=black&style=flat-square" alt="Android"/>
+      </a>
+    </td>
+     <td align="center">
+      <a href="https://www.mysql.com/" target="_blank">
+        <img src="https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white&style=flat-square" alt="MySQL"/>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://nodejs.org/" target="_blank">
+        <img src="https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white&style=flat-square" alt="Node.js"/>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://git-scm.com/" target="_blank">
+        <img src="https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=flat-square" alt="Git"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### 📊 Estadísticas en GitHub
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gliber15&show_icons=true&theme=dracula&hide_border=true" alt="GitHub Stats" width="420"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gliber15&layout=compact&theme=dracula&hide_border=true" alt="Top Languages" width="350"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Gliber15&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="420"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gliber15&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="350"/>
 </div>
 
 ---
-
-
 ---
 
 ### 🌐 Conéctate conmigo
-<div align="center">
-  <a href="https://www.linkedin.com/in/gliber-salazar-3a1a2b1b4/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat-square" alt="LinkedIn"/></a>
-  <a href="https://twitter.com/GliberSalazar"><img src="https://img.shields.io/badge/-X-000000?logo=x&logoColor=white&style=flat-square" alt="X"/></a>
-  <a href="mailto:glibersalazar@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?logo=gmail&logoColor=white&style=flat-square" alt="Email"/></a>
-</div>
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://www.linkedin.com/in/gliber-salazar-3a1a2b1b4/">
+        <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat-square" alt="LinkedIn"/>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://twitter.com/GliberSalazar">
+        <img src="https://img.shields.io/badge/-X-000000?logo=x&logoColor=white&style=flat-square" alt="X"/>
+      </a>
+    </td>
+    <td align="center">
+      <a href="mailto:glibersalazar@gmail.com">
+        <img src="https://img.shields.io/badge/-Email-D14836?logo=gmail&logoColor=white&style=flat-square" alt="Email"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
