@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWZhY2Q3NzgyM2VhNzE0M2Q5Y2M4N2M1M2Q1ZmU1YzU4ODVhNzVhOSZlcD12MV9pbnRlcm5hbF9naWZzX2dpZElkJmN0PWc/3o7TKtnuHOHHcxqZnq/giphy.gif" alt="Welcome GIF" width="280"/>
   <h1>¡Hola, soy Gliber Salazar! 👋</h1>
   <p><em>Desarrollador Full Stack & Mobile Developer | Apasionado por crear soluciones digitales multiplataforma 🚀</em></p>
 </div>
@@ -52,5 +51,5 @@
 
 <div align="center">
   <p>✨ "Transformando ideas en experiencias digitales multiplataforma" ✨</p>
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzVhNzQ2N2E0YzVhNzE0M2Q5Y2M4N2M1M2Q1ZmU1YzU4ODVhNzVhOSZlcD12MV9pbnRlcm5hbF9naWZzX2dpZElkJmN0PWc/3o7TKtnuHOHHcxqZnq/giphy.gif" alt="Footer GIF" width="180"/>
+  
 </div>
